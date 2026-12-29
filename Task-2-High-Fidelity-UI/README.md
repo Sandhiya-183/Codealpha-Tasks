@@ -16,3 +16,5 @@ Figma
 
 ## Internship
 CodeAlpha – UI/UX Design
+## Figma Prototype
+[View FoodieGo Prototype](https://www.figma.com/proto/rTV0volsoM6phC5YxwBToz/FoodieGo-wireframe)
